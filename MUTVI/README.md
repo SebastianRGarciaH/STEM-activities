@@ -148,3 +148,4 @@ MAIA se originó en el **NASA Space Apps Challenge 2025** (equipo STEM UDLAP). E
 - U.S. EPA. *Technical Assistance Document for the Reporting of Daily Air Quality – the Air Quality Index (AQI)*.
 - U.S. EPA / AirNow. *NowCast: How is the NowCast calculated?* — [airnow.gov](https://www.airnow.gov/)
 - Organización Mundial de la Salud. *Ambient (outdoor) air pollution* — [who.int](https://www.who.int/news-room/fact-sheets/detail/ambient-(outdoor)-air-quality-and-health)
+<img width="1912" height="866" alt="image" src="https://github.com/user-attachments/assets/8ca9d9b0-e4e4-4be4-8f28-3ab078d3afae" />
