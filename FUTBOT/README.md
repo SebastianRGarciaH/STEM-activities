@@ -253,3 +253,8 @@ Documentado con transparencia porque es parte de lo que valora la Categoría Ama
 - **Sin marcador visual de equipo en el video:** se optó por inferir el equipo según la mitad de cancha en la que cada robot aparece por primera vez, asumiendo (como en fútbol real) que un robot no cambia de equipo a media cancha.
 - **El recorte de cancha de `00_preprocess.py` salía más chico que la cancha real:** la limpieza de la máscara de pasto usaba solo erosión para quitar ruido, lo cual encoge el contorno detectado de forma permanente. Se cambió a apertura morfológica (erosión + dilatación) para limpiar el ruido sin perder tamaño real del campo.
 
+<img width="1426" height="1212" alt="01_heatmap" src="https://github.com/user-attachments/assets/9bf17b73-a27d-435c-b40a-ed040762eb0e" />
+<img width="1426" height="1212" alt="07_red_pases" src="https://github.com/user-attachments/assets/09f32fda-7586-4777-bbc7-752ab54e913c" />
+<img width="1426" height="1212" alt="06_posesion" src="https://github.com/user-attachments/assets/46c28a4f-0371-450d-b34c-67b2f7c9a4b7" />
+<img width="1426" height="1212" alt="05_voronoi" src="https://github.com/user-attachments/assets/80eb4606-124b-40f3-b6da-4b33e8af5acc" />
+
