@@ -9,7 +9,6 @@ Categoría: *Sustainable Products for Human Wellness*
 
 TibiaMod es una órtesis de tobillo y pie, impresa en 3D y hecha a la medida del paciente, construida alrededor de una plantilla con sensores. Combina en un solo dispositivo el soporte mecánico que hoy dan productos separados (plantilla ortopédica y férula) y la medición de la marcha durante el uso diario, para que el especialista pueda dar seguimiento a la disfunción del tendón tibial posterior (PTTD) en sus etapas tempranas.
 
-![Render de TibiaMod](evidencia/render.png)
 
 ---
 
