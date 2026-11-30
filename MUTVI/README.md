@@ -138,8 +138,10 @@ MAIA se originó en el **NASA Space Apps Challenge 2025** (equipo STEM UDLAP). E
 
 ## Autores
 
-- **Sebastián René García Herrero** — Ingeniería Biomédica, UDLAP · [@SebastianRGarciaH](https://github.com/SebastianRGarciaH)
-- **Dra. Osiris Díaz Torres** — Departamento de Ingeniería Química, Alimentos y Ambiental, UDLAP
+- **Sebastián**, UDLAP
+- **Gabriel**, UDLAP
+- **Lourdes**, UDLAP
+- **Melani**, UDLAP
 
 ## Referencias
 
