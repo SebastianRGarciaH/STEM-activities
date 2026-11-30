@@ -87,7 +87,7 @@ AAKRUTI/
 
 Material presentado en la competencia:
 
-- 📊 [Presentación](evidencia/IDC2026_submission.pdf)
+- 📊 [Presentación](evidencia/IDC2026_submission-1.pdf)
 
 ## Equipo
 
